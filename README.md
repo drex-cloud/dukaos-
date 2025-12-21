@@ -7,7 +7,7 @@
 ---
 
 ## 🚀 Live Demo
-**Frontend:** [https://duka-os.vercel.app](https://dukaos-frontend.vercel.app/)  
+**Frontend:** [https://duka-os.vercel.app](https://operatingsystem-lemon.vercel.app/)  
 **Backend API:** [https://dukaos-backend.onrender.com/api](https://dukaos-backend.onrender.com/api)  
 *(Note: Backend may take ~60 seconds to spin up on initial load due to Render's free tier sleep cycle.)*
 
